@@ -13,6 +13,13 @@ This is [Command Palette]<br>
 Press ctrl+shift+p ,  show command palette with MPLAB task , usually use this. <br>
 Press ctrl+p , show command palette only, press ">" to show MPLAB task. <br>
 <br>
+<br>
+<br>
+### correct button
+<br>![pic](pico/pic00/c1.png)<br>
+<br>![pic](pico/pic00/c2.png)<br>
+
+
 ## Exercise 0 : Install VSCode with Microchip extension in ubuntu 22
 [ex0](ex00.md)<br>
 <br>![pic](pico/pic00/f.png)<br>
