@@ -22,6 +22,7 @@ Press ctrl+p , show command palette only, press ">" to show MPLAB task. <br>
 
 ## Exercise 0 : Install VSCode with Microchip extension in ubuntu 22
 [ex0](ex00.md)<br>
+[ex0](ex00b.md)<br>
 <br>![pic](pico/pic00/f.png)<br>
 
 ## Exercise 1 : Using VSCode to flash factory fw which is created by MPLAB X IDE
